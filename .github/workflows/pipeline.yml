@@ -62,5 +62,5 @@ jobs:
 
       - name: Desplegar aplicacion
         run: |
-          docker compose up -d
-          docker compose ps
+          COMPOSE_PROJECT_NAME=springboot3-mongodb-angular14-crud docker compose up -d
+          COMPOSE_PROJECT_NAME=springboot3-mongodb-angular14-crud docker compose ps
