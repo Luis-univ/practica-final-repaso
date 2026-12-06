@@ -17,6 +17,7 @@ jobs:
       - name: Probar backend
         run: |
           docker run --rm \
+            --user "$(id -u):$(id -g)" \
             --network springboot3-mongodb-angular14-crud_default \
             -v "$GITHUB_WORKSPACE/backend/crud-application:/app" \
             -w /app \
